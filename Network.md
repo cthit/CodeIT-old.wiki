@@ -11,4 +11,5 @@ The communication between programs are primarily achieved with messages and mess
   * GOOD_TEAMNAME - Is sent from thet server to the client in response to NEW_TEAMNAME
 * CHUNKED_TRANSFER - Notifies the receiver that a chunked transfer is to be initiated, contains the total size of the data that is going to be sent.
   * CHUNK - Contains a chunk of the data in a chunked transfer, this packet will be repeatedly sent until the size sent with the CHUNKED_TRANSFER packet has been sent. This packet must be preceeded by a CHUNKED_TRANSFER packet.
+  * TRANSFER_ERROR - Sent by the server to the client to indicate that something has gone wrong with a chunked transfer so the client can abort.
 
